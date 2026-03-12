@@ -1,0 +1,93 @@
+/*Panel css*/
+/*Dentro de este archivo se manejan las variables necesesarias para implementar las librerias de las plantillas y accesorios WEB*/
+
+/*Área de llamado de las plantillas y accesorios*/
+/*@import url('www.librerias.com/libreria1.css');*/
+@import url('./animaciones/carga.css');
+@import url('./animaciones/portada/slide.css');
+@import url('./animaciones/zoom/zoom.css');
+@import url('./categorias/portada/hero.css');
+@import url('./categorias/menu/menuwebresponsive.css');
+@import url('./categorias/secciones/seccion1.css');
+@import url('./categorias/secciones/seccion2.css');
+@import url('./categorias/secciones/seccion3.css');
+@import url('./categorias/secciones/seccion4.css');
+@import url('./categorias/secciones/seccion5.css');
+@import url('./categorias/secciones/footer.css');
+@import url('./categorias/secciones/derechosreservados.css');
+
+/*Fin de llamado*/
+
+/*Área de declaración de variables*/
+:root {
+	/*Declaración de paleta de colores*/
+  	/* Colores base */
+  	--color1: #9E8123;
+  	--color2: #19171B;
+
+  	/* Acentos visuales */
+  	--color3: #212921;
+  	--color4: #2F2921;
+  	--color5: #563A17;
+
+  	/* Fondos y bordes */
+  	--color6: #5D8AA8;
+  	--color7: #56806F;
+  	--color8: #E6D9C4;
+	/*Fin de paleta*/
+
+	/*Imagen de pantalla de carga y portada*/
+	--v_p_inic: url('../../imgs/PORT_00.jpg');
+
+	/*Color de barra de progreso*/
+	--c_sup_bar: #FFC107;
+	--c_inf_bar: #D32F2F;
+
+	/*Color de titulo de bara de carga*/
+	--t_c_princ: #FFC107;
+
+	/*Color de marca de agua*/
+	--c_m_agua: #D32F2F;
+
+	/*Imagén principal de portada*/
+	--img_port: url('../imgs/PORT_00.jpg');
+
+	/*Imagen de fondo para sección de horario*/
+	--img_horario: url('../../imgs/HOR_00.jpg');
+
+	/*Fuentes de letra*/
+	--font-title: 'Playfair Display', serif;
+  --font-body: 'Inter', sans-serif;
+	/*Fin de las fuentes*/
+}
+/*Fin de la declaración*/
+
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	font-family: sans-serif;
+}
+/*Marca de agua*/
+.marca-agua {
+  position: fixed;
+  right: 0;
+  bottom: 0;
+  width: auto;
+  padding: 6px;
+  margin-right: 10px;
+  background-color: var(--color1);
+  color: white;
+  text-align: center;
+  border-top-left-radius: 15px;
+  border-top-right-radius: 15px;
+  opacity: 0.7;
+}
+.marca-agua a {
+  color: #fff;
+  text-decoration: none;
+}
+.marca-agua a span {
+  line-height: 10px;
+}
+/*Fin de marca*/

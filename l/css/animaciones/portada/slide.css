@@ -1,0 +1,20 @@
+/* Animación */
+@keyframes slideInRight {
+  0% {
+    opacity: 0;
+    transform: translateX(100px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Aplica animación al contenido */
+.hero-content {
+  max-width: 600px;
+  z-index: 1;
+  animation: slideInRight 1s ease-out forwards;
+  animation-delay: 0.3s;
+  opacity: 0; /* oculto al inicio */
+}

@@ -1,0 +1,77 @@
+.horarios-fondo {
+  background-image: var(--img_horario);
+  background-size: cover;
+  background-position: center;
+  padding: 4rem 2rem;
+  min-height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  position: relative;
+  text-align: center;
+}
+
+.contenedor {
+  background-color: rgba(0, 0, 0, 0.6);
+  padding: 3rem;
+  border-radius: 12px;
+  max-width: 600px;
+  animation: slideInUp 1s forwards;
+}
+
+h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.horarios-lista {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 2rem;
+  font-size: 1.2rem;
+  font-family: 'Inter', sans-serif;
+  line-height: 2;
+}
+
+.boton-accion {
+  color: #fff;
+  padding: 0.9rem 1.8rem;
+  font-weight: bold;
+  text-decoration: none;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+}
+
+.boton-accion:hover {
+  /*background-color: #a97245;*/
+  background-image: linear-gradient(to right, var(--color1), var(--color2));
+}
+
+/* Animación */
+@keyframes slideInUp {
+  from {
+    opacity: 0;
+    transform: translateY(60px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  h2 {
+    font-size: 2rem;
+  }
+
+  .horarios-lista {
+    font-size: 1rem;
+  }
+
+  .boton-accion {
+    padding: 0.7rem 1.4rem;
+  }
+}

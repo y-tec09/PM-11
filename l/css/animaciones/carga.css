@@ -1,0 +1,109 @@
+.cont-princ {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), var(--img_port);
+  height: 645px;
+  background-position: center;
+  background-size: cover;
+  position: relative;
+  background-repeat: no-repeat;
+}
+@media screen and (min-width: 800px) {
+  .cont-princ {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), var(--img_port);
+    height: 730px;
+    background-position: center;
+    background-size: cover;
+    position: relative;
+    background-repeat: no-repeat;
+  }
+}
+.t-carga {
+  color: #fff;
+  font-family: var(--font-title);
+}
+
+.header-princ {
+  width: auto;
+  height: 60px;
+  padding: 10px;
+}
+.main-princ {
+  width: auto;
+  height: auto;
+  padding: 10px;
+}
+.footer-princ {
+  width: auto;
+  height: 60px;
+  padding: 10px;
+}
+
+/*Barra de progreso*/
+
+.circle {
+      position: fixed;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      border-radius: 50%;
+      width: 0;
+      height: 0;
+      animation: expandFade 3s ease-out forwards;
+      z-index: 1;
+    }
+
+    @keyframes expandFade {
+      0% {
+        width: 0;
+        height: 0;
+        background-color: var(--color1);
+        opacity: 1;
+      }
+      33% {
+        background-color: var(--color2);
+      }
+      66% {
+        background-color: var(--color3);
+      }
+      100% {
+        width: 300vmax;
+        height: 300vmax;
+        background-color: var(--color4);
+        opacity: 0;
+      }
+    }
+
+    .intro-content {
+      position: fixed;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%) scale(0);
+      z-index: 2;
+      text-align: center;
+      animation: growIntro 2s ease-out 0.5s forwards;
+    }
+
+    @keyframes growIntro {
+      0% {
+        transform: translate(-50%, -50%) scale(0);
+        opacity: 0;
+      }
+      100% {
+        transform: translate(-50%, -50%) scale(1);
+        opacity: 1;
+      }
+    }
+
+    .intro-content img {
+      width: clamp(80px, 20vw, 150px);
+      margin-bottom: 1rem;
+    }
+
+    .intro-content h1 {
+      font-size: clamp(2rem, 5vw, 4rem);
+      font-family: var(--font-title);
+      color: var(--color1);
+      margin: 0;
+      padding: 0 1rem;
+    }
+
+/*Fin de barra de progreso*/

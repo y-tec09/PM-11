@@ -1,0 +1,82 @@
+/* Estilos base */
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-image: linear-gradient(to right, var(--color1), var(--color2));
+  opacity: 0.8;
+  color: white;
+  padding: 1rem 2rem;
+  position: fixed;     /* ← Cambio clave */
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+.logo img {
+  width: 50px;
+}
+
+/* Menú normal en desktop */
+.menu {
+  display: flex;
+  gap: 2rem;
+}
+
+.menu a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.menu a:hover {
+  color: #C58B5F;
+}
+
+/* Ícono hamburguesa solo en móviles */
+.menu-toggle {
+  display: none;
+  font-size: 1.8rem;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .menu {
+    position: fixed;
+    top: 0;
+    left: -100%; /* Cambiado de right a left */
+    height: 100%;
+    width: 250px;
+    background-image: linear-gradient(to right, var(--color2), var(--color1));
+    flex-direction: column;
+    padding: 2rem;
+    gap: 1.5rem;
+    transition: left 0.4s ease; /* transición suave desde la izquierda */
+    z-index: 1000;
+  }
+
+  .menu.active {
+    left: 0; /* Despliega el menú desde el borde izquierdo */
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+}
+
+.navbar.scrolled {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+  /*background-color: #111; /* O un color más sólido */
+  background-image: linear-gradient(to right, var(--color2), var(--color3));
+}

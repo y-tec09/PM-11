@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+	<meta name="encoding" charset="utf-8"/>
+	<meta name="author" content="Plantillas y Accesorios WEB"/>
+	<meta name="description" content="Nos dedicamos a desarrollar tecnologia de software siempre teniendo en mente las necesidades de los usuarios y las actividades a las que se dedican, tomando en cuenta esto nos esforzamos en desarrollar herramientas que les sean de utilidad en la vida cotidiana."/>
+	<meta name="keywords" content="Plantillas y Accesorios WEB"/>
+	<meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0">
+	<meta http-equiv="X-UA-Compatible" content="ie=edge">
+	<!--Propiedades facebook-->
+	<meta property="og:image" content="/l/css/imgs/card_fb.png" >
+	<meta property="og:description" content="Calidad a tu alcance" >
+	<meta property="og:title" content="Plantillas y Accesorios WEB" >
+	<!--Propiedades twitter-->
+	<meta name="twitter:title" content="Plantillas y Accesorios WEB">
+	<meta name="twitter:image" content="/l/css/imgs/card_tw.png">
+	<meta name="twitter:description" content="Calidad a tu alcance">
+	<!--Links-->
+	<title>Raíz & Filo</title>
+	<link href="https://fonts.googleapis.com/css2?family=Playfair+Display&family=Inter&display=swap" rel="stylesheet">
+	<link rel="stylesheet" type="text/css" href="../l/css/panel.css">
+	<link rel="shortcut icon" href="../l/css/imgs/LOGO_00.png">
+</head>
+<body oncontextmenu="return false">
+	<header class="encabezado">
+		<!--Área del encabezado-->
+		<div class="navbar">
+			<div class="logo"><img loading="lazy" src="../l/css/imgs/LOGO_00.png" alt="Raíz & Filo"></div>
+  				<nav id="menu" class="menu">
+    				<a href="#inicio">Inicio</a>
+    				<a href="#nosotros">Cortes</a>
+    				<a href="#servicios">Precios</a>
+    				<a href="#galeria">Equipo</a>
+    				<a href="#contacto">Contacto y horarios</a>
+  				</nav>
+  			<div class="menu-toggle" onclick="toggleMenu()">☰</div>	
+		</div>
+
+		<section class="hero">
+  			<div class="hero-content">
+    			<h1>Raíz & Filo</h1>
+    			<p>Desde la raíz hasta el último detalle. Estilo, técnica y esencia en cada corte.</p>
+    			<a href="#servicios" class="hero-btn">Ver servicios</a>
+  			</div>
+		</section>
+	</header>
+	<main class="main">
+		<!--Área del contenido-->
+		<section class="galeria-section">
+  			<h2 class="titulo-principal">Explora Nuestros Estilos</h2>
+  			<div class="galeria-cards">
+    			<div class="card slide-up">
+      				<img loading="lazy" src="../l/css/imgs/SECC_00.jpg" alt="Estilo 1" class="zoomable">
+      				<button class="btn">
+        				Ver Más
+        				<span class="icon"></span>
+      				</button>
+    			</div>
+    			<div class="modal-overlay" id="modal">
+  					<img src="../l/css/imgs/SECC_00.jpg" alt="Zoom" class="modal-img" id="modal-img" />
+				</div>
+    			<div class="card slide-up">
+      				<img loading="lazy" src="../l/css/imgs/SECC_01.jpg" alt="Estilo 2" class="zoomable">
+      				<button class="btn">
+        				Ver Más
+        				<span class="icon"></span>
+      				</button>
+    			</div>
+    			<div class="modal-overlay" id="modal">
+  					<img src="../l/css/imgs/SECC_01.jpg" alt="Zoom" class="modal-img" id="modal-img" />
+				</div>
+    			<div class="card slide-up">
+      				<img loading="lazy" src="../l/css/imgs/SECC_02.jpg" alt="Estilo 3" class="zoomable">
+      				<button class="btn">
+        				Ver Más
+        				<span class="icon"></span>
+      				</button>
+    			</div>
+    			<div class="modal-overlay" id="modal">
+  					<img src="../l/css/imgs/SECC_02.jpg" alt="Zoom" class="modal-img" id="modal-img" />
+				</div>
+  			</div>
+		</section>
+
+		<section class="precios-section">
+  			<div class="columna imagen-columna slide-left">
+    			<img loading="lazy" src="../l/css/imgs/SECC_03.jpg" alt="Estilo destacado">
+  			</div>
+  			<div class="columna precios-columna slide-right">
+    			<h2>Lista de Precios</h2>
+    			<ul class="lista-precios">
+      				<li><span>Corte Clásico</span><span>$180</span></li>
+      				<li><span>Fade + Diseño</span><span>$250</span></li>
+      				<li><span>Barba + Toalla caliente</span><span>$150</span></li>
+      				<li><span>Tinte Hombre</span><span>$320</span></li>
+      				<li><span>Paquete Premium</span><span>$450</span></li>
+    			</ul>
+  			</div>
+		</section>
+
+		<section class="equipo-section">
+  			<h2 class="equipo-titulo slide-top">Nuestro Equipo</h2>
+			<div class="equipo-cards">
+    			<div class="cards3 slide-left">
+      				<img loading="lazy" src="../l/css/imgs/SECC_04.jpg" alt="Barbero 1">
+      				<h3>Iván G.</h3>
+      				<p>Especialista en cortes clásicos y navaja tradicional.</p>
+    			</div>
+    			<div class="cards3 slide-bottom">
+	      			<img loading="lazy" src="../l/css/imgs/SECC_05.jpg" alt="Barbero 2">
+      				<h3>Anton M.</h3>
+      				<p>Experto en degradados, diseños y perfilado de barba.</p>
+    			</div>
+    			<div class="cards3 slide-right">
+      				<img loading="lazy" src="../l/css/imgs/SECC_06.jpg" alt="Barbero 3">
+      				<h3>Iván G.</h3>
+      				<p>Maestro en estilizado y tintes personalizados para hombres.</p>
+    			</div>
+  			</div>
+		</section>
+
+		<section class="seccion-dividida">
+  			<div class="columna imagen slide-left">
+    			<img loading="lazy" src="../l/css/imgs/SECC_07.jpg" alt="Imagen destacada">
+  			</div>
+  			<div class="columna contenido slide-right">
+    			<h2>Transforma tu Estilo</h2>
+    			<p>En Raíz & Filo, cada corte cuenta una historia. Descubre una experiencia personalizada, auténtica y con técnica impecable.</p>
+    			<a href="#reservar" class="boton-accion">Agendar Cita</a>
+  			</div>
+		</section>
+		
+		<section class="horarios-fondo">
+  			<div class="contenedor slide-up">
+    			<h2>Horarios de Atención</h2>
+    			<ul class="horarios-lista">
+      				<li><strong>Lunes a Viernes:</strong> 10:00 AM - 8:00 PM</li>
+      				<li><strong>Sábado:</strong> 10:00 AM - 6:00 PM</li>
+      				<li><strong>Domingo:</strong> Cerrado</li>
+    			</ul>
+    			<a href="#contacto" class="boton-accion">Contáctanos para Reservar</a>
+  			</div>
+		</section>
+	</main>
+	<footer class="footer-seccion">
+  		<div class="footer-columna logo-footer slide-up">
+    		<img loading="lazy" src="../l/css/imgs/LOGO_00.png" alt="Logo Raíz & Filo">
+  		</div>
+
+  		<div class="footer-columna menu slide-up">
+    		<h3>Menú</h3>
+    		<ul class="footer-menu">
+      			<li><a href="#inicio">Inicio</a></li>
+      			<li><a href="#servicios">Cortes</a></li>
+      			<li><a href="#galeria">Precios</a></li>
+      			<li><a href="#contacto">Equipo</a></li>
+      			<li><a href="#contacto">Contactos y horarios</a></li>
+    		</ul>
+  		</div>
+
+  		<div class="footer-columna descripcion slide-up">
+    		<h3>Sobre Nosotros</h3>
+    		<p>Barbería tradicional con esencia moderna. En Raíz & Filo, cada detalle está pensado para una experiencia única de estilo y carácter.</p>
+  		</div>
+
+  		<div class="footer-content">
+    		<p>© <span id="year"></span> Todos los derechos reservados. Raíz & Filo</p>
+  		</div>
+
+	</footer>
+	<div class="marca-agua" id="marca-agua">
+		<a href="#">
+			<img src="../l/css/imgs/logo.png" alt="logo-compañia" width="20px">
+		</a>
+	</div>
+	<script type="text/javascript" src="../l/js/menu-responsive.js"></script>
+	<script type="text/javascript" src="../l/js/zoom.js"></script>
+	<script type="text/javascript" src="../l/js/fechahora.js"></script>
+</body>
+</html>
